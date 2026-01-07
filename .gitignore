@@ -1,0 +1,14 @@
+# 忽略特定的檔案
+secret.txt
+
+# 忽略所有以 .log 結尾的檔案
+*.log
+
+# 忽略特定的資料夾 (及其下所有內容)
+temp/
+/node_modules/
+
+# 排除例外：不忽略這個檔案，即使它在被忽略的資料夾裡
+!important.log
+
+config.ini
